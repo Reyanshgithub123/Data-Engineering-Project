@@ -1,0 +1,9 @@
+{
+	"name": "adf-dollarsign-opp",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "17daee47-9b04-4aa5-a042-4025814e567f",
+		"tenantId": "da44f0c7-683d-41bd-b909-3028a7410279"
+	}
+}
