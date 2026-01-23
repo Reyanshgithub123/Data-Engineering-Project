@@ -167,5 +167,6 @@ Metadata management
 👤 Author
 
 Reyansh Sidha
-ECE @ PEC Chandigarh
-Aspiring Data Engineer | MERN Developer
+ECE @ PEC Chandigarh 3RD YEAR
+Aspiring Data Engineer
+
